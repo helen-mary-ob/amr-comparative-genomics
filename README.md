@@ -1,2 +1,2 @@
 # amr-comparative-genomics
-Comparison of antibiotic resistance genes in E. coli, K. pneumoniae and P. aeruginosa
+ Comparative Genomics of Antibiotic Resistance Genes in E. coli, K. pneumoniae and P. aeruginosa
