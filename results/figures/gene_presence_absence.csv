@@ -1,0 +1,168 @@
+gene,E. coli GCF_000005845.2,E. coli GCF_000008865.2,E. coli GCF_000019645.1,K. pneumoniae GCF_000240185.1,K. pneumoniae GCF_006364295.1,K. pneumoniae GCF_011045595.1,P. aeruginosa GCF_000006765.1,P. aeruginosa GCF_001045685.1,P. aeruginosa GCF_001457615.1,genomes_with_gene
+ArnT,1,1,1,1,1,1,1,1,1,9
+rsmA,1,1,1,1,1,1,1,1,1,9
+Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,1,1,1,1,1,1,0,0,0,6
+Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,1,1,1,1,1,1,0,0,0,6
+H-NS,1,1,1,1,1,1,0,0,0,6
+CRP,1,1,1,1,1,1,0,0,0,6
+Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,1,1,1,1,1,1,0,0,0,6
+msbA,1,1,1,1,1,1,0,0,0,6
+baeR,1,1,1,1,1,1,0,0,0,6
+leuO,1,1,1,1,1,1,0,0,0,6
+marA,1,1,1,1,1,1,0,0,0,6
+Klebsiella pneumoniae KpnF,1,1,1,1,1,1,0,0,0,6
+vanG,1,1,1,1,1,1,0,0,0,6
+Klebsiella pneumoniae KpnE,1,1,1,1,1,1,0,0,0,6
+emrR,1,1,1,1,1,1,0,0,0,6
+Escherichia coli UhpT with mutation conferring resistance to fosfomycin,0,0,1,1,1,1,0,0,0,4
+Escherichia coli soxR with mutation conferring antibiotic resistance,1,1,1,0,0,0,0,0,0,3
+Escherichia coli parC conferring resistance to fluoroquinolones,0,0,1,1,0,1,0,0,0,3
+Escherichia coli soxS with mutation conferring antibiotic resistance,1,1,1,0,0,0,0,0,0,3
+AcrS,1,1,1,0,0,0,0,0,0,3
+APH(3')-IIb,0,0,0,0,0,0,1,1,1,3
+APH(3'')-Ib,0,0,1,1,0,1,0,0,0,3
+Escherichia coli gyrA conferring resistance to fluoroquinolones,0,0,1,1,0,1,0,0,0,3
+MexA,0,0,0,0,0,0,1,1,1,3
+MdtQ,0,0,0,1,1,1,0,0,0,3
+Klebsiella pneumoniae OmpK37,0,0,0,1,1,1,0,0,0,3
+LptD,0,0,0,1,1,1,0,0,0,3
+Klebsiella pneumoniae KpnH,0,0,0,1,1,1,0,0,0,3
+Klebsiella pneumoniae KpnG,0,0,0,1,1,1,0,0,0,3
+MexG,0,0,0,0,0,0,1,1,1,3
+APH(6)-Id,0,0,1,1,0,1,0,0,0,3
+Escherichia coli mdfA,1,1,1,0,0,0,0,0,0,3
+Escherichia coli acrA,1,1,1,0,0,0,0,0,0,3
+"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",1,1,1,0,0,0,0,0,0,3
+FosA,0,0,0,0,0,0,1,1,1,3
+AcrE,1,1,1,0,0,0,0,0,0,3
+MuxC,0,0,0,0,0,0,1,1,1,3
+MuxA,0,0,0,0,0,0,1,1,1,3
+MuxB,0,0,0,0,0,0,1,1,1,3
+vanW gene in vanG cluster,0,0,0,0,0,0,1,1,1,3
+ugd,1,1,1,0,0,0,0,0,0,3
+mexP,0,0,0,0,0,0,1,1,1,3
+nalC,0,0,0,0,0,0,1,1,1,3
+sul2,0,0,1,1,0,1,0,0,0,3
+opmE,0,0,0,0,0,0,1,1,1,3
+nalD,0,0,0,0,0,0,1,1,1,3
+mdtN,1,1,1,0,0,0,0,0,0,3
+mexY,0,0,0,0,0,0,1,1,1,3
+mdtH,1,1,1,0,0,0,0,0,0,3
+mdtM,1,1,1,0,0,0,0,0,0,3
+mexM,0,0,0,0,0,0,1,1,1,3
+mdtA,1,1,1,0,0,0,0,0,0,3
+basS,0,0,0,0,0,0,1,1,1,3
+cprS,0,0,0,0,0,0,1,1,1,3
+arnA,0,0,0,0,0,0,1,1,1,3
+kdpE,1,1,1,0,0,0,0,0,0,3
+gadX,1,1,1,0,0,0,0,0,0,3
+evgA,1,1,1,0,0,0,0,0,0,3
+MexR,0,0,0,0,0,0,1,1,1,3
+MexS,0,0,0,0,0,0,1,1,1,3
+MexV,0,0,0,0,0,0,1,1,1,3
+MexW,0,0,0,0,0,0,1,1,1,3
+MexZ,0,0,0,0,0,0,1,1,1,3
+ParS,0,0,0,0,0,0,1,1,1,3
+MexB,0,0,0,0,0,0,1,1,1,3
+MexF,0,0,0,0,0,0,1,1,1,3
+MexE,0,0,0,0,0,0,1,1,1,3
+MexH,0,0,0,0,0,0,1,1,1,3
+MexK,0,0,0,0,0,0,1,1,1,3
+MexJ,0,0,0,0,0,0,1,1,1,3
+MexI,0,0,0,0,0,0,1,1,1,3
+aadA2,0,0,1,1,0,1,0,0,0,3
+acrB,1,1,1,0,0,0,0,0,0,3
+acrD,1,1,1,0,0,0,0,0,0,3
+Shigella flexneri acrA,0,0,0,1,1,1,0,0,0,3
+TriB,0,0,0,0,0,0,1,1,1,3
+YajC,0,0,0,0,0,0,1,1,1,3
+Type A NfxB,0,0,0,0,0,0,1,1,1,3
+TriC,0,0,0,0,0,0,1,1,1,3
+Pseudomonas aeruginosa CpxR,0,0,0,0,0,0,1,1,1,3
+ParR,0,0,0,0,0,0,1,1,1,3
+PmrF,1,1,1,0,0,0,0,0,0,3
+PmpM,0,0,0,0,0,0,1,1,1,3
+Pseudomonas aeruginosa catB7,0,0,0,0,0,0,1,1,1,3
+TEM-1,0,0,1,1,0,1,0,0,0,3
+Pseudomonas aeruginosa soxR,0,0,0,0,0,0,1,1,1,3
+Pseudomonas aeruginosa emrE,0,0,0,0,0,0,1,1,1,3
+YojI,1,1,1,0,0,0,0,0,0,3
+bacA,1,1,1,0,0,0,0,0,0,3
+adeF,0,0,0,1,1,1,0,0,0,3
+emrA,1,1,1,0,0,0,0,0,0,3
+eptA,1,1,1,0,0,0,0,0,0,3
+eptB,0,0,0,1,1,1,0,0,0,3
+emrY,1,1,1,0,0,0,0,0,0,3
+cpxA,1,1,1,0,0,0,0,0,0,3
+bcr-1,0,0,0,0,0,0,1,1,1,3
+OprN,0,0,0,0,0,0,1,1,1,3
+OprJ,0,0,0,0,0,0,1,1,1,3
+OprM,0,0,0,0,0,0,1,1,1,3
+OpmH,0,0,0,0,0,0,1,1,1,3
+OpmD,0,0,0,0,0,0,1,1,1,3
+OpmB,0,0,0,0,0,0,1,1,1,3
+OmpA,0,0,0,1,1,1,0,0,0,3
+mdtE,1,1,1,0,0,0,0,0,0,3
+mdtC,1,1,1,0,0,0,0,0,0,3
+mdtB,1,1,1,0,0,0,0,0,0,3
+evgS,1,1,1,0,0,0,0,0,0,3
+emrB,1,1,1,0,0,0,0,0,0,3
+mdtP,1,1,1,0,0,0,0,0,0,3
+mdtO,1,1,1,0,0,0,0,0,0,3
+mexN,0,0,0,0,0,0,1,1,1,3
+cprR,0,0,0,0,0,0,1,1,1,3
+mdtF,1,1,1,0,0,0,0,0,0,3
+MexT,0,0,0,0,0,0,0,1,1,2
+MexD,0,0,0,0,0,0,1,1,0,2
+oqxA,0,0,0,0,1,1,0,0,0,2
+PDC-5,0,0,0,0,0,0,0,1,1,2
+TolC,0,1,1,0,0,0,0,0,0,2
+OXA-904,0,0,0,0,0,0,0,1,1,2
+Escherichia coli emrE,1,1,0,0,0,0,0,0,0,2
+FosA6,0,0,0,1,0,1,0,0,0,2
+APH(3')-Ia,0,0,1,0,0,1,0,0,0,2
+MexC,0,0,0,0,0,0,0,1,1,2
+mexQ,0,0,0,0,0,0,1,1,0,2
+qacEdelta1,0,0,0,1,0,1,0,0,0,2
+basR,0,0,0,0,0,0,0,1,1,2
+mdtG,1,0,1,0,0,0,0,0,0,2
+BRP(MBL),0,0,0,0,0,1,0,0,0,1
+AcrF,1,0,0,0,0,0,0,0,0,1
+CTX-M-14,0,0,0,1,0,0,0,0,0,1
+EC-5,0,0,1,0,0,0,0,0,0,1
+AAC(3)-IVa,0,0,0,0,0,1,0,0,0,1
+AAC(3)-IId,0,0,0,0,0,1,0,0,0,1
+AAC(3)-IIc,0,0,0,1,0,0,0,0,0,1
+AAC(6')-Ib10,0,0,0,0,0,1,0,0,0,1
+FosA3,0,0,0,0,0,1,0,0,0,1
+Escherichia coli cyaA with mutation conferring resistance to fosfomycin,0,0,1,0,0,0,0,0,0,1
+Escherichia coli ampC beta-lactamase,1,0,0,0,0,0,0,0,0,1
+CTX-M-65,0,0,0,0,0,1,0,0,0,1
+EC-15,0,1,0,0,0,0,0,0,0,1
+CrcB,0,0,0,0,1,0,0,0,0,1
+EreA,0,0,0,0,0,1,0,0,0,1
+APH(4)-Ia,0,0,0,0,0,1,0,0,0,1
+KPC-2,0,0,0,1,0,0,0,0,0,1
+SHV-1,0,0,0,0,0,1,0,0,0,1
+SHV-11,0,0,0,1,0,0,0,0,0,1
+PDC-1,0,0,0,0,0,0,1,0,0,1
+Mrx,0,0,0,0,0,1,0,0,0,1
+NDM-3,0,0,0,0,0,1,0,0,0,1
+OXA-1,0,0,0,0,0,1,0,0,0,1
+OXA-50,0,0,0,0,0,0,1,0,0,1
+aadA16,0,0,0,0,0,1,0,0,0,1
+fosA5,0,0,0,0,1,0,0,0,0,1
+floR,0,0,0,0,0,1,0,0,0,1
+dfrA32,0,0,0,0,0,1,0,0,0,1
+cmlA9,0,0,0,1,0,0,0,0,0,1
+catII from Escherichia coli K-12,0,0,1,0,0,0,0,0,0,1
+dfrA12,0,0,0,0,0,1,0,0,0,1
+dfrA14,0,0,1,0,0,0,0,0,0,1
+arr-3,0,0,0,0,0,1,0,0,0,1
+catB3,0,0,0,0,0,1,0,0,0,1
+emrK,0,0,1,0,0,0,0,0,0,1
+mphA,0,0,0,0,0,1,0,0,0,1
+rmtB,0,0,0,1,0,0,0,0,0,1
+sul1,0,0,0,0,0,1,0,0,0,1
+tet(A),0,0,1,0,0,0,0,0,0,1
+tet(C),0,0,0,0,0,1,0,0,0,1

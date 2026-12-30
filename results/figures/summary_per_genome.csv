@@ -1,0 +1,10 @@
+species,genome,total_hits,different_genes,perfect_hits,strict_hits
+E. coli,E. coli GCF_000005845.2,52,51,36,16
+E. coli,E. coli GCF_000008865.2,51,50,10,41
+E. coli,E. coli GCF_000019645.1,65,64,14,51
+K. pneumoniae,K. pneumoniae GCF_000240185.1,44,40,15,29
+K. pneumoniae,K. pneumoniae GCF_006364295.1,30,28,4,26
+K. pneumoniae,K. pneumoniae GCF_011045595.1,96,57,48,48
+P. aeruginosa,P. aeruginosa GCF_000006765.1,55,55,39,16
+P. aeruginosa,P. aeruginosa GCF_001045685.1,58,58,23,35
+P. aeruginosa,P. aeruginosa GCF_001457615.1,56,56,23,33
